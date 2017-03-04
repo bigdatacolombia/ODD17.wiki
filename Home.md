@@ -31,6 +31,11 @@ Ganadores
 
 # Economía Colaborativa
 
-*
+* Jose Alberto Magdaleno Hernández	1234567890
+* Ixent Galpin	303572
+* Orangel Barrera	1085502539
+* William mauricio bustos carrillo	79831326
+* Oscar Arley Riveros Rey	1070961767
+* Sebastián toro	1087408149
 
 
