@@ -40,6 +40,15 @@ Ganadores
 
 # Encuentra datos cuando no hay datos
 
+* Javier Rey	80098853
+* William mauricio bustos carrillo	79831326
+* José Magdaleno	1234567890
+* Jeison José Bolaño Pabón	1082915441
+* Oscar Ivan Romero Correa	79841906
+* Ixent Galpin	303572
+* Angélica María Batista Morales	50931028
+* Orangel Barrera	1085502539
+
+# Análisis Exploratorio de datos
+
 *
-
-
