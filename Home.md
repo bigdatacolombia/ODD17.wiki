@@ -20,3 +20,13 @@ Ganadores
 * Carlos Ramírez	1022353037
 * Oscar Ivan Romero Correa	79841906
 
+# Portales de datos abiertos
+
+* Jeison José Bolaño Pabón	1082915441
+* Oscar Arley Riveros Rey	1070961767
+* Fernando Montaño	1020723955
+* Widmer Camilo Morales Ariza	1016021327
+* Sebastián toro	1087408149
+* Angie Katherine Reyes	1033749276
+
+
