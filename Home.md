@@ -1,0 +1,22 @@
+Ganadores
+
+# Definicion Datos Libres
+
+* Ixent Galpin	303572
+* Leonardo Ramírez-Ordóñez	970
+* Carlos Ramírez	1022353037
+* Jose Alberto Magdaleno Hernández	1234567890
+* Manuel Fabian Moreno López	1071167849
+* Orangel Barrera	1085502539
+* Sebastián Malagón Pérez	1018460570
+
+# OpenStreetMap
+
+* Fernando Montaño	1020723955
+* José Apolinar Motta Rojas	93451923
+* Wendy Vanessa Castillo Gomez	1010225591
+* juan camilo arciniegas vargas	1016086621
+* Saúl Leonardo Celis Valbuena	1022985266
+* Carlos Ramírez	1022353037
+* Oscar Ivan Romero Correa	79841906
+
