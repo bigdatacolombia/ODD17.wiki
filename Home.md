@@ -8,7 +8,7 @@
 ## OpenStreetMap
 
 * Fredy Gamez [@fredygamez](http://twitter.com/fredygamez)
-* Leonardo Gutierrez
+* Leonardo Gutierrez [@leoguti](http://twitter.com/leoguti)
 *
 
 ## Portales de datos abiertos
