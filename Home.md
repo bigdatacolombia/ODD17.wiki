@@ -1,54 +1,98 @@
-Ganadores
+# Presentaciones
 
-# Definicion Datos Libres
+## Definición Datos Libres
 
-* Ixent Galpin	303572
-* Leonardo Ramírez-Ordóñez	970
-* Carlos Ramírez	1022353037
-* Jose Alberto Magdaleno Hernández	1234567890
-* Manuel Fabian Moreno López	1071167849
-* Orangel Barrera	1085502539
-* Sebastián Malagón Pérez	1018460570
+* Pilar Saenz [@mapisaro](http://twitter.com/mapisaro) - Fundación Karisma [@karisma](http://twitter.com/Karisma)
+*
 
-# OpenStreetMap
+## OpenStreetMap
 
-* Fernando Montaño	1020723955
-* José Apolinar Motta Rojas	93451923
-* Wendy Vanessa Castillo Gomez	1010225591
-* juan camilo arciniegas vargas	1016086621
-* Saúl Leonardo Celis Valbuena	1022985266
-* Carlos Ramírez	1022353037
-* Oscar Ivan Romero Correa	79841906
+* Fredy Gamez [@fredygamez](http://twitter.com/fredygamez)
+* Leonardo Gutierrez
+*
 
-# Portales de datos abiertos
+## Portales de datos abiertos
 
-* Jeison José Bolaño Pabón	1082915441
-* Oscar Arley Riveros Rey	1070961767
-* Fernando Montaño	1020723955
-* Widmer Camilo Morales Ariza	1016021327
-* Sebastián toro	1087408149
-* Angie Katherine Reyes	1033749276
+* Alexandra Gomez
+* http://inviasopendata-invias.opendata.arcgis.com/
+* http://alcaldiadeguarne-guarne.opendata.arcgis.com/
+* https://www.medellin.gov.co/geomedellin/#divOpenData
+* http://geodata-manizales-sigalcmzl.opendata.arcgis.com/
+* http://www.datosabiertos.esri.co        
+* http://datosabiertos.bogota.gov.co/
 
-# Economía Colaborativa
+## Economía Colaborativa
 
-* Jose Alberto Magdaleno Hernández	1234567890
-* Ixent Galpin	303572
-* Orangel Barrera	1085502539
-* William mauricio bustos carrillo	79831326
-* Oscar Arley Riveros Rey	1070961767
-* Sebastián toro	1087408149
+* Gustavo Palacios [@gpalacios](http://twitter.com/gpalacios) - Sharecollab [@sharecollabco](http://twitter.com/sharecollabco)
+*
 
-# Encuentra datos cuando no hay datos
+## Encuentra datos cuando no hay datos
 
-* Javier Rey	80098853
-* William mauricio bustos carrillo	79831326
-* José Magdaleno	1234567890
-* Jeison José Bolaño Pabón	1082915441
-* Oscar Ivan Romero Correa	79841906
-* Ixent Galpin	303572
-* Angélica María Batista Morales	50931028
-* Orangel Barrera	1085502539
+* Lennin Suescun [@lenninlsd](http://twitter.com/lenninlsd)
+*
 
-# Análisis Exploratorio de datos
+## Análisis Exploratorio de datos
 
-*Widmer Camilo Morales Ariza	1016021327
+* Mario Morales [@emetricz](http://twitter.com/emetricz)
+* Jose Zea
+*
+
+## La importancia de los datos libres en la sociedad
+
+* Luis Hernando Aguilar [@luishernando](http://twitter.com/luishernando)
+* https://youtu.be/wzKfO7DbavI
+
+# Ganadores
+
+## Definición Datos Libres
+
+* Ixent Galpin
+* Leonardo Ramírez-Ordóñez
+* Carlos Ramírez
+* Jose Alberto Magdaleno Hernández
+* Manuel Fabian Moreno López
+* Orangel Barrera
+* Sebastián Malagón Pérez
+
+## OpenStreetMap
+
+* Fernando Montaño
+* José Apolinar Motta Rojas
+* Wendy Vanessa Castillo Gomez
+* juan camilo arciniegas vargas
+* Saúl Leonardo Celis Valbuena
+* Carlos Ramírez
+* Oscar Ivan Romero Correa
+
+## Portales de datos abiertos
+
+* Jeison José Bolaño Pabón
+* Oscar Arley Riveros Rey
+* Fernando Montaño
+* Widmer Camilo Morales Ariza
+* Sebastián toro
+* Angie Katherine Reyes
+
+## Economía Colaborativa
+
+* Jose Alberto Magdaleno Hernández
+* Ixent Galpin
+* Orangel Barrera
+* William mauricio bustos carrillo
+* Oscar Arley Riveros Rey
+* Sebastián toro
+
+## Encuentra datos cuando no hay datos
+
+* Javier Rey
+* William mauricio bustos carrillo
+* José Magdaleno
+* Jeison José Bolaño Pabón
+* Oscar Ivan Romero Correa
+* Ixent Galpin
+* Angélica María Batista Morales
+* Orangel Barrera
+
+## Análisis Exploratorio de datos
+
+* Widmer Camilo Morales Ariza
