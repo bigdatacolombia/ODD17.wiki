@@ -24,7 +24,7 @@
 ## Economía Colaborativa
 
 * Gustavo Palacios [@gpalacios](http://twitter.com/gpalacios) - Sharecollab [@sharecollabco](http://twitter.com/sharecollabco)
-*
+* https://www.slideshare.net/gpalaciosharing/conferencia-economia-colaborativa-sharecollab-open-data-day-2017
 
 ## Encuentra datos cuando no hay datos
 
