@@ -37,7 +37,7 @@
 * Jose Zea
 *
 
-## La importancia de los datos libres en la sociedad
+## Los datos abiertos ayudan a salvar vidas
 
 * Luis Hernando Aguilar [@luishernando](http://twitter.com/luishernando)
 * https://youtu.be/wzKfO7DbavI
