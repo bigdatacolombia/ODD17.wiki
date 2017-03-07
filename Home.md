@@ -4,7 +4,7 @@
 
 * Pilar Saenz [@mapisaro](http://twitter.com/mapisaro) - Fundación Karisma [@karisma](http://twitter.com/Karisma)
 * https://dl.dropboxusercontent.com/u/629628/presentaciones/OpenDataDay2017.pdf
-  * (Editable) https://t.co/5kpMSqjWLj
+  * (Editable) http://dl.dropbox.com/u/629628/presentaciones/OpenDataDay2017.odp
 
 ## OpenStreetMap
 
