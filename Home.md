@@ -9,7 +9,7 @@
 
 * Fredy Gamez [@fredygamez](http://twitter.com/fredygamez)
 * Leonardo Gutierrez [@leoguti](http://twitter.com/leoguti)
-*
+* https://goo.gl/AzQ23A
 
 ## Portales de datos abiertos
 
@@ -29,7 +29,7 @@
 ## Encuentra datos cuando no hay datos
 
 * Lennin Suescun [@lenninlsd](http://twitter.com/lenninlsd)
-*
+* https://docs.google.com/presentation/d/1Oe5ph8YvvNxXVp4eo-ks_8aHNwytzi8xIFEN2_Sc_FQ
 
 ## Análisis Exploratorio de datos
 
